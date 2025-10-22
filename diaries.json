@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1001,
+    "title": "Sunset in Romania",
+    "date": "2022-10-01",
+    "content": "The sky turned orange and pink as we walked through the old bazaar. It felt magical.",
+    "category": "Travel"
+  },
+  {
+    "id": 1002,
+    "title": "First Day at University",
+    "date": "2023-07-20",
+    "content": "Nervous but excited. Met new friends and explored the campus. A new chapter begins.",
+    "category": "Life"
+  },
+  {
+    "id": 1003,
+    "title": "Rainy Thoughts",
+    "date": "2025-10-10",
+    "content": "Rain tapping on the window. A perfect day for tea and reflection.",
+    "category": "Mood"
+  },
+  {
+    "id": 1004,
+    "title": "Coding Breakthrough",
+    "date": "2025-10-15",
+    "content": "Finally fixed that bug in my diary app. Felt like a superhero!",
+    "category": "Tech"
+  }
+]

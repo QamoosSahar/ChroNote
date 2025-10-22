@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Diary | ChroNote</title>
+    <!-- Bootstrap, Font and CSS links -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" href="icon.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header with navbar -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-transparent">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">ChroNote</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+            <div class="ms-3 mt-2" style="position: relative;">
+                <button id="darkModeToggle" class="btn btn-outline-dark">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Login</a></li>
+                        <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+                        <li class="nav-item"><a class="nav-link" href="diary.html">Add Diary</a></li>
+                        <li class="nav-item"><a class="nav-link" href="profile.html">Profile</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#" id="logoutBtn">Logout</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main section with add diary form -->
+    <main class="container mt-5">
+        <section class="row justify-content-center">
+            <div class="col-md-6">
+                <h2 class="text-center mb-4">Add New Diary</h2>
+                <form id="addDiaryForm">
+                    <div class="mb-3">
+                        <label for="diaryTitle" class="form-label">Memory Title</label>
+                        <input type="text" class="form-control" id="diaryTitle" placeholder="e.g. My trip to Miami" required aria-required="true">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="diaryDate" class="form-label">Date</label>
+                        <input type="date" class="form-control" id="diaryDate" required aria-required="true">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="diaryContent" class="form-label">Memory Content</label>
+                        <textarea class="form-control" id="diaryContent" rows="4" placeholder="Write your memory here..." required aria-required="true"></textarea>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="diaryCategory" class="form-label">Category</label>
+                        <select class="form-select" id="diaryCategory" required>
+                            <option value="">Select a category</option>
+                            <option value="Travel">Travel</option>
+                            <option value="Daily">Daily</option>
+                            <option value="Emotional">Emotional</option>
+                            <option value="Work">Work</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">Save Memory</button>
+                    <p class="text-danger mt-2" id="addError" role="alert"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-transparent text-center p-3 mt-5">
+        <p>&copy; 2025 My Diary App | <a href="contact.html">Contact Us</a></p>
+        <div>
+            <a href="#" class="text-gold me-2"><i class="fab fa-facebook" aria-label="Facebook"></i></a>
+            <a href="#" class="text-gold me-2"><i class="fab fa-twitter" aria-label="Twitter"></i></a>
+            <a href="#" class="text-gold"><i class="fab fa-instagram" aria-label="Instagram"></i></a>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="javascript.js" defer></script>
+</body>
+</html>

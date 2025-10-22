@@ -1,0 +1,228 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Roboto:wght@300;400&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #2c3e50;
+    color: #ffd700;
+    background-image: url(night\ 3.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    transition: background-color 0.5s ease;
+    margin: 0;
+    padding: 0;
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: #1e074d;
+}
+
+body .btn {
+    background-color: #426068;
+    color: #ffffffa9;
+    border-color: #555555c0;
+}
+
+body.dark-mode .btn {
+    background-color: #7c0b0bc0;
+    color: #ffffffa9;
+    border-color: #555555c0;
+}
+
+body.dark-mode .btn:hover {
+    background-color: #520606d0;
+}
+
+h1, h2, h3, h4 {    
+    font-family: 'Cinzel', serif;
+    color: #ffaa00e5;
+}
+
+body.dark-mode h1, h2, h3, h4 {
+    font-family: 'Cinzel', sans-serif;
+    color: #ffd504;
+}
+
+p, a, button, input, textarea, label {
+    font-family: 'Roboto', sans-serif;
+}
+
+body.dark-mode p,a, button, input, textarea, label{
+    font-family: 'Roboto', sans-serif;
+    color: #ffd504;
+}
+
+.navbar {
+    background-color: rgba(44, 62, 80, 0.8);
+}
+
+.navbar-brand, .nav-link {
+    color: #ffd700 !important;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #aeb780 !important;
+}
+
+#profileImage {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #6d2929;
+}
+
+.site-logo {
+  width: 200px;
+  height: auto;
+  margin: 10px;
+}
+
+/* Diary Card */
+.diary-card {
+    background-color: rgba(255, 255, 255, 0.2);
+    border: 1px solid #ffd700;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: fadeIn 1s ease-in-out;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+body.dark-mode .diary-card {
+    background-color: rgba(167, 131, 157, 0.2);
+    color: #69175cbb;
+    background: linear-gradient(135deg, #8b7676, #bfbfc7);
+}
+
+.diary-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.2);
+    z-index: 3;
+    background: linear-gradient(135deg, #76797a, #71817a);
+}
+
+/* Forms */
+.form-control {
+    background-color: rgba(13, 61, 74, 0.1);
+    border: 1px solid #ffd700;
+    color: #1b1919;
+}
+
+.dark-mode .form-control{
+    background-color: rgba(129, 13, 13, 0.1);
+}
+
+.form-control:focus {
+    border-color: #6a1b9a;
+    box-shadow: 0 0 5px rgba(106, 27, 154, 0.5);
+}
+
+.btn-primary {
+    background-color: #6a1b9a;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #142829;
+}
+
+.btn-success {
+    background-color: #ffd700;
+    border: none;
+    color: #2C3E50;
+    transition: background-color 0.3s ease;
+}
+
+.btn-success:hover {
+    background-color: #142829;
+}
+
+.btn-danger {
+    background-color: #0b1200;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+body .btn-danger {
+    background-color: #3d767a;
+}
+
+body .btn-danger:hover{
+    background-color: #234447;
+}
+
+body.dark-mode .btn-danger {
+  background-color: #9e647c;
+  border-color: #4b585278;
+}
+
+body.dark-mode .btn-danger:hover {
+    background-color: #83425df3;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+  background-color: rgba(167, 131, 157, 0.2);
+  color: #201e1ec0;
+  border-color:#ffd700;
+}
+
+body.dark-mode .btn-primary {
+  background-color: #7c0b0bc0;
+  border-color: #7c0b0bc0;
+}
+
+.btn-danger:hover {
+    background-color: #ffd700;
+}
+
+/* Dark mode */
+body.dark-mode {
+    /* background-color: #102039; */
+    background-image: url(light\ 2.jpg);
+}
+
+.dark-mode .navbar {
+    background-color: #391023;
+}
+
+#darkModeToggle i {
+  color: #ffd700;
+  opacity: 1;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+body.dark-mode #darkModeToggle i {
+  color: #ffd700;
+}
+
+
+/* Animation keyframe */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Media queries for responsive */
+@media (max-width: 768px) {
+    .diary-card {
+        margin-bottom: 15px;
+    }
+    .col-md-6 {
+        padding: 0 10px;
+    }
+}
+
+/* Accessibility */
+a:focus, button:focus, input:focus {
+    outline: 2px solid #ffd700;
+    outline-offset: 2px;
+}
+
+.text-gold {
+    color: #ffd700;
+}
